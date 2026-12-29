@@ -71,6 +71,7 @@ incentrata su dati biometrici per identificare o verificare l'identità di una p
 | :--- | :---: | :--- | :--- | 
 |[**Adversarial.io – Fighting mass image recognition**](https://adversarial.io/)|[**Exif Jpeg header manipulation tool**](https://www.sentex.ca/~mwandel/jhead/)|[**Fake news debunker by InVID & WeVerify**](https://chrome.google.com/webstore/detail/fake-news-debunker-by-inv/mhccpoafgdgbhnjfhkcmgknndkeenfhe?hl=it)|[**GitHub - EstensioniChromeOSINT - Metadati**](https://github.com/CScorza/EstensioniChromeOSINT#metadati)|
 |[**ExtractMetadata.com**](https://www.extractmetadata.com/)||||
+|[**ImageGauge - dimensioni, DPI/PPI e formato di stampa**](https://imagegauge.com/)||||
 
 ### Ricerca seriale Camera dalle Foto
 |[**Camera Trace**](http://www.cameratrace.com/trace)|[**Stolen Camera Finder**](https://www.stolencamerafinder.com/)|
